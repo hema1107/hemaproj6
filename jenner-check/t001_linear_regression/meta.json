@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_linear_regression",
+  "source_file": "linear regression.sas",
+  "source_blob_sha": "e161d4efe535b564d31f22cf8faff89e809366a9",
+  "source_commit": "f7afd130882cfab712c6371c7ae1e23642eeac07",
+  "notes": "Simple linear regression of y on x (PROC PRINT, SGSCATTER, REG with CLB, alpha=0.1) on the script's inline datalines; script copied unmodified."
+}

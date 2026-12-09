@@ -1,0 +1,39 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          DATA Pratice1;
+5          input x y;
+6          datalines;
+16         ;
+NOTE: DATA WORK.PRATICE1
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: The data set WORK.PRATICE1 has 9 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17         PROC PRINT DATA= Pratice1;
+18
+19         PROC SGSCATTER DATA = Pratice1;
+NOTE: PROC PRINT data=WORK.PRATICE1
+
+
+NOTE: There were 9 observations read from the data set WORK.PRATICE1.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+20         plot x*y;
+21
+22         PROC REG DATA = pratice1 alpha=0.1;
+NOTE: PROC SGSCATTER data=WORK.PRATICE1
+
+23         model y=x / clb;
+24
+25         /* y-hat = B0 + B1*X */
+26
+27         /* MO: B1 = 0 */
+28         /* Alt: B1 !=0 */
+NOTE: PROC REG data=WORK.PRATICE1
+
